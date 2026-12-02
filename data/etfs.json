@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-01T23:56:08Z",
+  "last_updated": "2026-12-02T01:07:08Z",
   "data": {
-    "last_updated": "2026-12-01T23:56:07.727Z",
+    "last_updated": "2026-12-02T01:07:07.606Z",
     "data": [
       {
         "ETF_NSE_Code": "NSE:MOM30IETF",
@@ -20,7 +20,7 @@
         "Chart_Link": "https://www.tradingview.com/x/mjfVmhGm/",
         "Daily average volume in last 90 days": 764289.3898305085,
         "Daily average volume in last 365 days": 1582775.4081632653,
-        "RSI": 71.2,
+        "RSI": 71.1,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -42,7 +42,7 @@
         "Chart_Link": "https://www.tradingview.com/x/i6GhuJp3/",
         "Daily average volume in last 90 days": 56365.898305084746,
         "Daily average volume in last 365 days": 67194.35510204082,
-        "RSI": 79.58,
+        "RSI": 79.42,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -64,7 +64,7 @@
         "Chart_Link": "https://www.tradingview.com/x/BYsljU9x/",
         "Daily average volume in last 90 days": 253631.3220338983,
         "Daily average volume in last 365 days": 433274.3795918367,
-        "RSI": 73.2,
+        "RSI": 74.4,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -86,7 +86,7 @@
         "Chart_Link": "https://www.tradingview.com/x/c78qxOeG/",
         "Daily average volume in last 90 days": 108483.2372881356,
         "Daily average volume in last 365 days": 380913.7020408163,
-        "RSI": 70.44,
+        "RSI": 71.01,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -108,7 +108,7 @@
         "Chart_Link": "https://www.tradingview.com/x/ppDAAUZp/",
         "Daily average volume in last 90 days": 1097461.440677966,
         "Daily average volume in last 365 days": 1627207.3714285714,
-        "RSI": 70.59,
+        "RSI": 72.8,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -130,7 +130,7 @@
         "Chart_Link": "https://www.tradingview.com/x/u2yS329C/",
         "Daily average volume in last 90 days": 34498749.89830509,
         "Daily average volume in last 365 days": 46114826.74285714,
-        "RSI": 34.31,
+        "RSI": 32.03,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -152,7 +152,7 @@
         "Chart_Link": "https://www.tradingview.com/x/jOebsxw9/",
         "Daily average volume in last 90 days": 83252.7627118644,
         "Daily average volume in last 365 days": 135148.2775510204,
-        "RSI": 59.48,
+        "RSI": 60.77,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -174,7 +174,7 @@
         "Chart_Link": "https://www.tradingview.com/x/utrg1vV9/",
         "Daily average volume in last 90 days": 679055.033898305,
         "Daily average volume in last 365 days": 754316.4979591836,
-        "RSI": 47.78,
+        "RSI": 48.87,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -196,7 +196,7 @@
         "Chart_Link": "https://www.tradingview.com/x/wIjnIzHV/",
         "Daily average volume in last 90 days": 32892.745762711864,
         "Daily average volume in last 365 days": 26513.18775510204,
-        "RSI": 73.46,
+        "RSI": 73.69,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -218,7 +218,7 @@
         "Chart_Link": "https://www.tradingview.com/x/i5RMCfGJ/",
         "Daily average volume in last 90 days": 2616786.2881355933,
         "Daily average volume in last 365 days": 2196645.0081967213,
-        "RSI": 70.04,
+        "RSI": 70.15,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -240,7 +240,7 @@
         "Chart_Link": "https://www.tradingview.com/x/X0bVz4Wc/",
         "Daily average volume in last 90 days": 17874.661016949154,
         "Daily average volume in last 365 days": 17889.01632653061,
-        "RSI": 85.99,
+        "RSI": 87.47,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -262,7 +262,7 @@
         "Chart_Link": "https://www.tradingview.com/x/ZEohPTQk/",
         "Daily average volume in last 90 days": 248581.05084745763,
         "Daily average volume in last 365 days": 271690.9102040816,
-        "RSI": 80.83,
+        "RSI": 81.42,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -284,7 +284,7 @@
         "Chart_Link": "https://www.tradingview.com/x/oFxr0YV2/",
         "Daily average volume in last 90 days": 97489.61016949153,
         "Daily average volume in last 365 days": 123342.28278688525,
-        "RSI": 64.54,
+        "RSI": 67.42,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -306,7 +306,7 @@
         "Chart_Link": "https://www.tradingview.com/x/DGvR7YPw/",
         "Daily average volume in last 90 days": 388308.69491525425,
         "Daily average volume in last 365 days": 664669.7428571428,
-        "RSI": 76.21,
+        "RSI": 76.28,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -328,7 +328,7 @@
         "Chart_Link": "https://www.tradingview.com/x/jTVEoY84/",
         "Daily average volume in last 90 days": 155171.9661016949,
         "Daily average volume in last 365 days": 262256.51020408166,
-        "RSI": 77.37,
+        "RSI": 78.48,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -350,7 +350,7 @@
         "Chart_Link": "https://www.tradingview.com/x/SEW8KcB1/",
         "Daily average volume in last 90 days": 67537.77966101695,
         "Daily average volume in last 365 days": 93735.54285714286,
-        "RSI": 76.27,
+        "RSI": 75.2,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -372,7 +372,7 @@
         "Chart_Link": "https://www.tradingview.com/x/DNPkfUm9/",
         "Daily average volume in last 90 days": 553133.7966101695,
         "Daily average volume in last 365 days": 581038.2653061225,
-        "RSI": 70.67,
+        "RSI": 70.04,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -394,7 +394,7 @@
         "Chart_Link": "https://www.tradingview.com/x/P0WUHpmI/",
         "Daily average volume in last 90 days": 300039.77966101695,
         "Daily average volume in last 365 days": 375605.88979591837,
-        "RSI": 75.44,
+        "RSI": 75.19,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -416,7 +416,7 @@
         "Chart_Link": "https://www.tradingview.com/x/irLZv6F7/",
         "Daily average volume in last 90 days": 1574682.593220339,
         "Daily average volume in last 365 days": 2237164.5591836735,
-        "RSI": 68.03,
+        "RSI": 66.95,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -460,7 +460,7 @@
         "Chart_Link": "https://www.tradingview.com/x/KlRLXOSZ/",
         "Daily average volume in last 90 days": 894320.7288135593,
         "Daily average volume in last 365 days": 916317.8612244898,
-        "RSI": 74.68,
+        "RSI": 75.65,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -482,7 +482,7 @@
         "Chart_Link": "https://www.tradingview.com/x/wrlO6Esx/",
         "Daily average volume in last 90 days": 1352808.93220339,
         "Daily average volume in last 365 days": 1914188.3755102041,
-        "RSI": 70.84,
+        "RSI": 70.16,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -504,7 +504,7 @@
         "Chart_Link": "https://www.tradingview.com/x/DvlC07GR/",
         "Daily average volume in last 90 days": 99845.01694915254,
         "Daily average volume in last 365 days": 138579.55918367347,
-        "RSI": 69.54,
+        "RSI": 70.26,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -526,7 +526,7 @@
         "Chart_Link": "https://www.tradingview.com/x/W9OxAB8f/",
         "Daily average volume in last 90 days": 969747.9491525424,
         "Daily average volume in last 365 days": 299576.15102040814,
-        "RSI": 55.39,
+        "RSI": 51.97,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -548,7 +548,7 @@
         "Chart_Link": "https://www.tradingview.com/x/rRfTASkg/",
         "Daily average volume in last 90 days": 958972.7118644068,
         "Daily average volume in last 365 days": 850061.6163265306,
-        "RSI": 55.55,
+        "RSI": 54.29,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -570,7 +570,7 @@
         "Chart_Link": "https://www.tradingview.com/x/bzZaTF4A/",
         "Daily average volume in last 90 days": 1066332.5084745763,
         "Daily average volume in last 365 days": 1145264.1714285715,
-        "RSI": 79.62,
+        "RSI": 80.5,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -592,7 +592,7 @@
         "Chart_Link": "https://www.tradingview.com/x/GqXQ2OzF/",
         "Daily average volume in last 90 days": 8752831.898305085,
         "Daily average volume in last 365 days": 8412727.265306123,
-        "RSI": 78.45,
+        "RSI": 79,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -614,7 +614,7 @@
         "Chart_Link": "https://www.tradingview.com/x/S99aCFqR/",
         "Daily average volume in last 90 days": 670372.8644067796,
         "Daily average volume in last 365 days": 675475.5714285715,
-        "RSI": 69.44,
+        "RSI": 69.43,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -636,7 +636,7 @@
         "Chart_Link": "https://www.tradingview.com/x/MDUW65lN/",
         "Daily average volume in last 90 days": 1486356.06779661,
         "Daily average volume in last 365 days": 1416905.0734693878,
-        "RSI": 66.35,
+        "RSI": 65.44,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -658,7 +658,7 @@
         "Chart_Link": "https://www.tradingview.com/x/LEfNtJKB/",
         "Daily average volume in last 90 days": 594964.0508474576,
         "Daily average volume in last 365 days": 978724.2734693878,
-        "RSI": 71.89,
+        "RSI": 72.2,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -680,7 +680,7 @@
         "Chart_Link": "https://www.tradingview.com/x/QbCGHIjk/",
         "Daily average volume in last 90 days": 895794.4745762711,
         "Daily average volume in last 365 days": 876606.5142857142,
-        "RSI": 65.66,
+        "RSI": 64.45,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -702,7 +702,7 @@
         "Chart_Link": "https://www.tradingview.com/x/ifdWB6U6/",
         "Daily average volume in last 90 days": 806662.1016949152,
         "Daily average volume in last 365 days": 922283.5469387755,
-        "RSI": 75.98,
+        "RSI": 76.39,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -724,7 +724,7 @@
         "Chart_Link": "https://www.tradingview.com/x/5Ee4SCOm/",
         "Daily average volume in last 90 days": 51280.84745762712,
         "Daily average volume in last 365 days": 63977.49387755102,
-        "RSI": 75.03,
+        "RSI": 75.59,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -746,7 +746,7 @@
         "Chart_Link": "https://www.tradingview.com/x/P9vaiMpL/",
         "Daily average volume in last 90 days": 191413.83050847458,
         "Daily average volume in last 365 days": 260161.39591836734,
-        "RSI": 69.27,
+        "RSI": 68.18,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -768,7 +768,7 @@
         "Chart_Link": "https://www.tradingview.com/x/LIFBc8jd/",
         "Daily average volume in last 90 days": 466114.74576271186,
         "Daily average volume in last 365 days": 539325.987755102,
-        "RSI": 76.67,
+        "RSI": 77.07,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -790,7 +790,7 @@
         "Chart_Link": "https://www.tradingview.com/x/E3BUzNfh/",
         "Daily average volume in last 90 days": 1841224.2372881356,
         "Daily average volume in last 365 days": 1734126.3975409835,
-        "RSI": 77.37,
+        "RSI": 77.57,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -812,7 +812,7 @@
         "Chart_Link": "https://www.tradingview.com/x/JLfFUxIL/",
         "Daily average volume in last 90 days": 754977.8983050848,
         "Daily average volume in last 365 days": 523754.4,
-        "RSI": 84.06,
+        "RSI": 83.15,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -834,7 +834,7 @@
         "Chart_Link": "https://www.tradingview.com/x/XAD7Pkg2/",
         "Daily average volume in last 90 days": 65838.10169491525,
         "Daily average volume in last 365 days": 79061.26122448979,
-        "RSI": 85.15,
+        "RSI": 84.12,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -856,7 +856,7 @@
         "Chart_Link": "https://www.tradingview.com/x/9EjSjfrU/",
         "Daily average volume in last 90 days": 134737,
         "Daily average volume in last 365 days": 123319.18775510204,
-        "RSI": 75.62,
+        "RSI": 76.02,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -878,7 +878,7 @@
         "Chart_Link": "https://www.tradingview.com/x/gD8DSgW3/",
         "Daily average volume in last 90 days": 1628005.5762711863,
         "Daily average volume in last 365 days": 2761597.5469387756,
-        "RSI": 73.02,
+        "RSI": 72.46,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -900,7 +900,7 @@
         "Chart_Link": "https://www.tradingview.com/x/VPXbf6Sh/",
         "Daily average volume in last 90 days": 120525.79661016949,
         "Daily average volume in last 365 days": 99416.01632653062,
-        "RSI": 65.68,
+        "RSI": 69.47,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -922,7 +922,7 @@
         "Chart_Link": "https://www.tradingview.com/x/A60zFaxa/",
         "Daily average volume in last 90 days": 50405.61016949153,
         "Daily average volume in last 365 days": 56449.163265306124,
-        "RSI": 73.07,
+        "RSI": 72.47,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -944,7 +944,7 @@
         "Chart_Link": "https://www.tradingview.com/x/zOBqiQyG/",
         "Daily average volume in last 90 days": 14559627,
         "Daily average volume in last 365 days": 17586680.668032788,
-        "RSI": 61.25,
+        "RSI": 64.48,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -966,7 +966,7 @@
         "Chart_Link": "https://www.tradingview.com/x/6MXAxv0p/",
         "Daily average volume in last 90 days": 6647098.050847458,
         "Daily average volume in last 365 days": 14083748.530612245,
-        "RSI": 52.95,
+        "RSI": 53.52,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -988,7 +988,7 @@
         "Chart_Link": "https://www.tradingview.com/x/mcTnxuPK/",
         "Daily average volume in last 90 days": 391008.0677966102,
         "Daily average volume in last 365 days": 509987.69795918366,
-        "RSI": 77.82,
+        "RSI": 77.44,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1010,7 +1010,7 @@
         "Chart_Link": "https://www.tradingview.com/x/R8iArwIn/",
         "Daily average volume in last 90 days": 2834512.7288135593,
         "Daily average volume in last 365 days": 3297216.4081632653,
-        "RSI": 77.93,
+        "RSI": 76.84,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1032,7 +1032,7 @@
         "Chart_Link": "https://www.tradingview.com/x/zJQDHttP/",
         "Daily average volume in last 90 days": 492394.9830508475,
         "Daily average volume in last 365 days": 429507.5224489796,
-        "RSI": 80.24,
+        "RSI": 80.04,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1054,7 +1054,7 @@
         "Chart_Link": "https://www.tradingview.com/x/RRZqYbWD/",
         "Daily average volume in last 90 days": 944178.6779661017,
         "Daily average volume in last 365 days": 1025385.6244897959,
-        "RSI": 75.7,
+        "RSI": 75.66,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1076,7 +1076,7 @@
         "Chart_Link": "https://www.tradingview.com/x/DYbgOnxC/",
         "Daily average volume in last 90 days": 1673397.406779661,
         "Daily average volume in last 365 days": 3094452.9959183675,
-        "RSI": 70.65,
+        "RSI": 76.29,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1098,7 +1098,7 @@
         "Chart_Link": "https://www.tradingview.com/x/LEzGsyGP/",
         "Daily average volume in last 90 days": 5233308.779661017,
         "Daily average volume in last 365 days": 6095384.808163266,
-        "RSI": 81.59,
+        "RSI": 80.53,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1120,7 +1120,7 @@
         "Chart_Link": "https://www.tradingview.com/x/hhvI0XFj/",
         "Daily average volume in last 90 days": 5085243.135593221,
         "Daily average volume in last 365 days": 4476873.428571428,
-        "RSI": 73.15,
+        "RSI": 73.53,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1142,7 +1142,7 @@
         "Chart_Link": "https://www.tradingview.com/x/3qWJrp6r/",
         "Daily average volume in last 90 days": 2201367.372881356,
         "Daily average volume in last 365 days": 3132593.881632653,
-        "RSI": 73.8,
+        "RSI": 74.06,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1164,7 +1164,7 @@
         "Chart_Link": "https://www.tradingview.com/x/yRJb4IMC/",
         "Daily average volume in last 90 days": 402962.0169491525,
         "Daily average volume in last 365 days": 534533.5469387755,
-        "RSI": 80.32,
+        "RSI": 81.84,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1186,7 +1186,7 @@
         "Chart_Link": "https://www.tradingview.com/x/iofbKQsH/",
         "Daily average volume in last 90 days": 23106.71186440678,
         "Daily average volume in last 365 days": 29811.428571428572,
-        "RSI": 73.09,
+        "RSI": 73.7,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1208,7 +1208,7 @@
         "Chart_Link": "https://www.tradingview.com/x/wFBAGZNK/",
         "Daily average volume in last 90 days": 625245.5084745763,
         "Daily average volume in last 365 days": 533136.0612244898,
-        "RSI": 77.37,
+        "RSI": 80.29,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1230,7 +1230,7 @@
         "Chart_Link": "https://www.tradingview.com/x/I0RYaPhj/",
         "Daily average volume in last 90 days": 294374.71186440677,
         "Daily average volume in last 365 days": 335559.15102040814,
-        "RSI": 76.83,
+        "RSI": 77.22,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1252,7 +1252,7 @@
         "Chart_Link": "https://www.tradingview.com/x/e5wPRE4V/",
         "Daily average volume in last 90 days": 37903.542372881355,
         "Daily average volume in last 365 days": 53928.220408163266,
-        "RSI": 68.01,
+        "RSI": 67.39,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1274,7 +1274,7 @@
         "Chart_Link": "https://www.tradingview.com/x/pwXFA7a7/",
         "Daily average volume in last 90 days": 1005918.220338983,
         "Daily average volume in last 365 days": 453144.7102040816,
-        "RSI": 55.88,
+        "RSI": 54.73,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1296,7 +1296,7 @@
         "Chart_Link": "https://www.tradingview.com/x/h8VrK5Xa/",
         "Daily average volume in last 90 days": 1146019.1694915255,
         "Daily average volume in last 365 days": 423375.52653061226,
-        "RSI": 43.9,
+        "RSI": 42.74,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1318,7 +1318,7 @@
         "Chart_Link": "https://www.tradingview.com/x/gEGfHZy8/",
         "Daily average volume in last 90 days": 494332.9491525424,
         "Daily average volume in last 365 days": 549230.0778688524,
-        "RSI": 79.43,
+        "RSI": 79.56,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1340,7 +1340,7 @@
         "Chart_Link": "https://www.tradingview.com/x/SLMQDLst/",
         "Daily average volume in last 90 days": 261227.45762711865,
         "Daily average volume in last 365 days": 295116.0489795918,
-        "RSI": 82.48,
+        "RSI": 82.06,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1362,7 +1362,7 @@
         "Chart_Link": "https://www.tradingview.com/x/loeQADzT/",
         "Daily average volume in last 90 days": 31083082.77966102,
         "Daily average volume in last 365 days": 53663709.053061225,
-        "RSI": 31.73,
+        "RSI": 30.11,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1384,7 +1384,7 @@
         "Chart_Link": "https://www.tradingview.com/x/VXXvq73U/",
         "Daily average volume in last 90 days": 21813.57627118644,
         "Daily average volume in last 365 days": 25293.45306122449,
-        "RSI": 79.88,
+        "RSI": 80.35,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1406,7 +1406,7 @@
         "Chart_Link": "https://www.tradingview.com/x/OkGk27V2/",
         "Daily average volume in last 90 days": 414819.9491525424,
         "Daily average volume in last 365 days": 505288.0489795918,
-        "RSI": 74.98,
+        "RSI": 74.6,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1428,7 +1428,7 @@
         "Chart_Link": "https://www.tradingview.com/x/2IWjDN62/",
         "Daily average volume in last 90 days": 160266.7966101695,
         "Daily average volume in last 365 days": 130237.9918367347,
-        "RSI": 94.38,
+        "RSI": 93.69,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1450,7 +1450,7 @@
         "Chart_Link": "https://www.tradingview.com/x/6JX6AR5v/",
         "Daily average volume in last 90 days": 230210.7627118644,
         "Daily average volume in last 365 days": 237904.1947368421,
-        "RSI": 73.42,
+        "RSI": 73.95,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1472,7 +1472,7 @@
         "Chart_Link": "https://www.tradingview.com/x/YdoCNCgN/",
         "Daily average volume in last 90 days": 995098.3220338983,
         "Daily average volume in last 365 days": 812587.1795918368,
-        "RSI": 61.27,
+        "RSI": 61.36,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1494,7 +1494,7 @@
         "Chart_Link": "https://www.tradingview.com/x/T0sRnSK5/",
         "Daily average volume in last 90 days": 1080127.2542372881,
         "Daily average volume in last 365 days": 1058222.612244898,
-        "RSI": 78.52,
+        "RSI": 78.38,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1516,7 +1516,7 @@
         "Chart_Link": "https://www.tradingview.com/x/VxuhHNY8/",
         "Daily average volume in last 90 days": 350658.3220338983,
         "Daily average volume in last 365 days": 789519.6816326531,
-        "RSI": 68.91,
+        "RSI": 71.18,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1538,7 +1538,7 @@
         "Chart_Link": "https://www.tradingview.com/x/ZlIZwgld/",
         "Daily average volume in last 90 days": 143800.7966101695,
         "Daily average volume in last 365 days": 164533.64081632654,
-        "RSI": 70.22,
+        "RSI": 69.38,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
@@ -1560,7 +1560,7 @@
         "Chart_Link": null,
         "Daily average volume in last 90 days": 1146019.1694915255,
         "Daily average volume in last 365 days": 423375.52653061226,
-        "RSI": 43.9,
+        "RSI": 42.74,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
         "Dynamic_Stop_Loss": "❌ Exit Triggered"
