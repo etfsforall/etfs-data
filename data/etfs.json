@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16T03:01:45Z",
+  "last_updated": "2026-12-16T03:42:06Z",
   "data": {
-    "last_updated": "2026-12-16T03:01:45.046Z",
+    "last_updated": "2026-12-16T03:42:06.285Z",
     "data": [
       {
         "ETF_NSE_Code": "NSE:MOM30IETF",
@@ -116,10 +116,10 @@
       {
         "ETF_NSE_Code": "NSE:GOLDBEES",
         "ETF_NAME": "Gold",
-        "CMP": 103.42,
+        "CMP": 103.13,
         "WK_52": 99.88,
-        "CMP-52WKLow": 3.5400000000000063,
-        "PERCENT_CHANGE": 3.544253103724476,
+        "CMP-52WKLow": 3.25,
+        "PERCENT_CHANGE": 3.2539046856227474,
         "SMA_22": 104.35047619047617,
         "S1": 113.77,
         "S2": 104.89,
@@ -1348,10 +1348,10 @@
       {
         "ETF_NSE_Code": "NSE:SILVERBEES",
         "ETF_NAME": "Domestic price of Silver- based on LBMA Silver daily spot fixing price",
-        "CMP": 140.89,
+        "CMP": 140.6,
         "WK_52": 137.6,
-        "CMP-52WKLow": 3.289999999999992,
-        "PERCENT_CHANGE": 2.3909883720930174,
+        "CMP-52WKLow": 3,
+        "PERCENT_CHANGE": 2.1802325581395348,
         "SMA_22": 148.59238095238098,
         "S1": 201.6,
         "S2": 180.46,
