@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T17:00:00Z",
+  "last_updated": "2026-12-21T17:52:58Z",
   "data": {
-    "last_updated": "2026-12-21T16:59:59.707Z",
+    "last_updated": "2026-12-21T17:52:58.328Z",
     "data": [
       {
         "ETF_NSE_Code": "NSE:MOM30IETF",
@@ -524,8 +524,8 @@
         "R2": 172,
         "R3": 190,
         "Chart_Link": "https://www.tradingview.com/x/W9OxAB8f/",
-        "Daily average volume in last 90 days": 692318.344262295,
-        "Daily average volume in last 365 days": 298895.9918367347,
+        "Daily average volume in last 90 days": 692318.5081967213,
+        "Daily average volume in last 365 days": 298896.0326530612,
         "RSI": 40.27,
         "Trend_Counter": 0,
         "Momentum_Signal": "⚪ Neutral",
